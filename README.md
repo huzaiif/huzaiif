@@ -4,7 +4,7 @@
 ### 👨‍💻 About Me 
 
 - 💡 Just a human teaching machines how to think (and sometimes overthink). 
-- 🎓 Computer Science Engineering graduate with specialising in Data Science, AI/ML, and Deep Learning.
+- 🎓 Computer Science Engineering graduate specializing in Data Science, AI/ML, and Deep Learning.
 - ⚙️ Currently working on freelance AI projects.
 - 🚀 Into **GenAI, Agentic AI, RAGs, LLM Fine-Tuning**, and anything that makes machines a bit smarter.
 - 🧠 Interested in building production-ready AI systems with LLM orchestration, AI agents, tool calling, Model Context Protocol (MCP), evaluation, and inference optimization. 
